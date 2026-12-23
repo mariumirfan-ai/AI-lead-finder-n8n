@@ -26,11 +26,11 @@ This workflow builds the lead list automatically and scores every lead, so the s
 - Search list is managed from a simple Google Sheet
 
 ## Tools used
-n8n, Apify, GPT-4.1 mini, Google Sheets, JavaScript
+n8n, Apify, OpenRouter (AI model), Google Sheets, JavaScript
 
 ## Setup
 1. Download `workflow.json` and import it into n8n
-2. Add your own Google Sheets, Apify and AI model credentials
+2. Add your own Google Sheets, Apify and OpenRouter credentials
 3. Connect your own Google Sheet for searches and leads
 4. Run it once manually to test, then publish it
 
@@ -39,4 +39,5 @@ Working project. No real lead data or API keys are included.
 
 ## Author
 **Marium Irfan**, AI Automation Specialist
-[LinkedIn](https://www.linkedin.com/in/marium-irfan/)
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/marium-irfan/)
