@@ -39,4 +39,4 @@ Working project. No real lead data or API keys are included.
 
 ## Author
 **Marium Irfan**, AI Automation Specialist
-[LinkedIn] https://www.linkedin.com/in/marium-irfan/
+[LinkedIn](https://www.linkedin.com/in/marium-irfan/)
