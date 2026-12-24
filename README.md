@@ -16,7 +16,7 @@ This workflow builds the lead list automatically and scores every lead, so the s
 3. **Pick searches:** takes 3 pending searches per run and marks them as done
 4. **Scrape:** collects matching businesses from Google Maps through the Apify API
 5. **Clean:** tidies the data and removes duplicate leads
-6. **Score:** GPT-4.1 mini rates each lead
+6. **Score:** an AI model (through OpenRouter) rates each lead
 7. **Save:** adds the scored leads to Google Sheets
 
 ## Key features
